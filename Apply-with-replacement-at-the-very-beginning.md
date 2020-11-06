@@ -1,5 +1,4 @@
 
-  // apply with_replacement corruption
   if(apply_with_replacement_corruption) {
     std::cout << "\napply_with_replacement_corruption to the train_data" << std::endl;
 
